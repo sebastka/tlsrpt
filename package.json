@@ -28,13 +28,13 @@
     "@hono/node-server": "^2.1.13",
     "hono": "^4.13.28",
     "imapflow": "^2.15.0",
-    "mailparser": "^3.15.0",
+    "mailparser": "^3.15.5",
     "mariadb": "^3.5.5",
     "openid-client": "^6.9.1"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/mailparser": "^3.9.0",
+    "@types/mailparser": "^3.10.0",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
