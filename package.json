@@ -25,7 +25,7 @@
     "docker:build": "docker build -t tlsrpt:local ."
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.11",
+    "@hono/node-server": "^2.1.13",
     "hono": "^4.13.28",
     "imapflow": "^2.15.0",
     "mailparser": "^3.15.0",
