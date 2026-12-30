@@ -28,7 +28,7 @@
     "@hono/node-server": "^2.1.13",
     "hono": "^4.13.28",
     "imapflow": "^2.15.0",
-    "mailparser": "^3.15.5",
+    "mailparser": "^3.15.17",
     "mariadb": "^3.5.5",
     "openid-client": "^6.9.1"
   },
